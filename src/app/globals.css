@@ -82,7 +82,7 @@
   .main { min-width: 0; min-height: 100dvh; }
   .topbar { min-height: 78px; border-bottom: 1px solid var(--border); background: #fcfbf9; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .welcome { max-width: 760px; width: 100%; margin: auto; padding: 50px 50px 30px; }
-  .welcome h1 { font-size: 36px; line-height: 1.5; letter-spacing: -.025em; margin: 0 0 32px; font-weight: 600; }
+  .welcome h1 { font-size: 36px; line-height: 1.5; letter-spacing: -.025em; margin: 0 0 8px; font-weight: 600; }
   .welcome h1 span { color: var(--primary); }
   .app-footer { padding: 16px 40px 22px; display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12px; margin-top: auto; }
   .workspace { display: flex; flex-direction: column; flex: 1; min-height: 0; padding: 32px 36px 0; }
@@ -128,7 +128,7 @@
     .main { min-height: calc(100dvh - 66px); }
     .topbar { min-height: 55px; padding: 0 19px; }
     .welcome { padding: 38px 24px 30px; }
-    .welcome h1 { font-size: 29px; margin-bottom: 25px; }
+    .welcome h1 { font-size: 29px; }
     .app-footer { padding: 18px 22px; }
     .workspace { padding: 24px 16px 0; }
     .workspace-heading { margin-bottom: 18px; }

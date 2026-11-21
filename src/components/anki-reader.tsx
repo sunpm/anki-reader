@@ -272,6 +272,10 @@ export function AnkiReader() {
       </Alert>}
       {!session ? <section className="welcome">
         <h1>打开你的<br /><span>Anki 卡包。</span></h1>
+        <div className="mb-7 flex flex-wrap items-center gap-x-3 gap-y-1">
+          <p className="text-sm leading-6 text-muted-foreground">无需安装 Anki，就能在浏览器里搜索卡片、阅读正反面。</p>
+          <Button variant="link" size="sm" asChild><Link href="/guide">使用指南<ChevronRight /></Link></Button>
+        </div>
         <Empty className="border bg-card">
           <EmptyHeader>
             <EmptyMedia variant="icon"><Upload /></EmptyMedia>
